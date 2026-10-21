@@ -219,7 +219,3 @@ python3 artifacts/vqc/convert_pt_to_json.py
 ```bash
 python generate_boxplots.py
 ```
-
-
-
-
