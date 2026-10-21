@@ -1,9 +1,6 @@
 # Quantum Machine Learning: Hybrid VQC vs. Quantum Kernel SVM
 
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-1.15-orange?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![PennyLane](https://img.shields.io/badge/PennyLane-0.30-lightblue?logo=pytorch&logoColor=white)](https://pennylane.ai/)
-[![Qiskit](https://img.shields.io/badge/Qiskit-0.43-purple?logo=qiskit&logoColor=white)](https://qiskit.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](https://opensource.org/licenses/MIT)
 
 
@@ -15,7 +12,9 @@
 
 # Overview
 
-This repository hosts an Advanced Quantum Machine Learning (QML) project designed for rigorous comparative analysis and reproducible research. It implements and benchmarks two leading NISQ-era paradigms:
+Forked from https://github.com/rasidi3112/Quantum-Machine-Learning. Upstream authorship and license notices are retained.
+
+This fork contains a quantum machine-learning benchmark project. The checked-in dependency versions are recorded in `requirements.txt`; runtime badges are omitted where they conflict with that file. Reproducibility and any performance conclusions depend on the configuration, seeds and saved experiment artifacts. It implements and benchmarks two leading NISQ-era paradigms:
 
 **Hybrid Variational Quantum Classifier (VQC):** A trainable quantum-classical hybrid model optimized end-to-end using PyTorch and PennyLane.
 
